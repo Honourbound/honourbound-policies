@@ -75,7 +75,7 @@
   <ul>
     <li><strong>Wave applications and review records:</strong> kept for up to <strong>6 months</strong> from the application submission date, then automatically deleted from the bot database.</li>
     <li><strong>Royal Raven correspondence:</strong> kept for up to <strong>6 months</strong> from the date the Raven record was created, then automatically deleted from the bot database.</li>
-    <li><strong>Royal Raven preferences:</strong> an active opt-in preference is kept while you remain opted in. When you use <code>/royalraven disable</code>, the bot deletes the saved preference record and removes the Receiver role where possible.</li>
+    <li><strong>Royal Raven preferences:</strong> an active opt-in preference is kept while you remain opted in. Opting out means using <code>/royalraven disable</code>; the bot then deletes the saved preference record and removes the Receiver role where possible. Leaving the Discord server is not the same as using this command: the bot will no longer deliver Ravens to someone who is no longer a server member, but the current bot code does not automatically delete that saved preference solely because the member leaves. You can request its deletion by contacting us.</li>
     <li><strong>Royal Decrees:</strong> kept in the bot's archive as roleplay/lore history. The current bot does not apply an automatic expiry period to Royal Decree records.</li>
   </ul>
   <p>The bot runs its database cleanup when it starts and then checks daily for expired Wave applications, Royal Raven correspondence and any old inactive preference records. The six-month retention period is therefore enforced by the bot's current automatic cleanup function for the database records listed above.</p>
